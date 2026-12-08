@@ -1,0 +1,19 @@
+{
+  "buildTime": "2026-12-08T13:30:00.000Z",
+  "sources": [
+    {
+      "id": "PepperCarrot",
+      "name": "Pepper & Carrot",
+      "author": "Paperback-custom",
+      "desc": "English open-license webcomic by David Revoy. Unofficial extension; CC BY 4.0.",
+      "website": "https://github.com/Spoon10010/Paperback-custom",
+      "contentRating": "EVERYONE",
+      "version": "1.0.0",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://www.peppercarrot.com",
+      "intents": 5
+    }
+  ],
+  "builtWith": {"toolchain": "0.8.11", "types": "0.8.11"}
+}
