@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-20T10:00:00.000Z",
+  "buildTime": "2026-12-20T11:10:24.096Z",
   "sources": [
     {
       "id": "PepperCarrot",
@@ -61,6 +61,24 @@
         }
       ],
       "websiteBaseURL": "https://buondua.com",
+      "intents": 5
+    },
+    {
+      "id": "DankeNSFW",
+      "name": "Danke fürs Lesen (NSFW)",
+      "author": "Paperback-custom",
+      "desc": "Experimental adapter for the separate NSFW catalogue",
+      "website": "https://github.com/Spoon10010/Paperback-custom",
+      "contentRating": "ADULT",
+      "version": "0.1.0",
+      "icon": "icon.png",
+      "tags": [
+        {
+          "text": "18+",
+          "type": "warning"
+        }
+      ],
+      "websiteBaseURL": "https://danke.moe/nsfw/",
       "intents": 5
     }
   ],
