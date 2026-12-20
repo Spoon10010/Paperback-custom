@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-08T13:30:00.000Z",
+  "buildTime": "2026-12-20T10:00:00.000Z",
   "sources": [
     {
       "id": "PepperCarrot",
@@ -13,7 +13,59 @@
       "tags": [],
       "websiteBaseURL": "https://www.peppercarrot.com",
       "intents": 5
+    },
+    {
+      "id": "Danke",
+      "name": "Danke fürs Lesen",
+      "author": "Paperback-custom",
+      "desc": "Experimental Guya adapter for Paperback 0.8",
+      "website": "https://github.com/Spoon10010/Paperback-custom",
+      "contentRating": "MATURE",
+      "version": "0.1.0",
+      "icon": "icon.png",
+      "tags": [],
+      "websiteBaseURL": "https://danke.moe",
+      "intents": 5
+    },
+    {
+      "id": "MadaraDex",
+      "name": "MadaraDex",
+      "author": "Paperback-custom",
+      "desc": "Experimental Madara adapter; protected pages are unsupported",
+      "website": "https://github.com/Spoon10010/Paperback-custom",
+      "contentRating": "ADULT",
+      "version": "0.1.0",
+      "icon": "icon.png",
+      "tags": [
+        {
+          "text": "18+",
+          "type": "warning"
+        }
+      ],
+      "websiteBaseURL": "https://madaradex.org",
+      "intents": 5
+    },
+    {
+      "id": "Buondua",
+      "name": "Buondua",
+      "author": "Paperback-custom",
+      "desc": "Experimental public gallery reader",
+      "website": "https://github.com/Spoon10010/Paperback-custom",
+      "contentRating": "ADULT",
+      "version": "0.1.0",
+      "icon": "icon.png",
+      "tags": [
+        {
+          "text": "18+",
+          "type": "warning"
+        }
+      ],
+      "websiteBaseURL": "https://buondua.com",
+      "intents": 5
     }
   ],
-  "builtWith": {"toolchain": "0.8.11", "types": "0.8.11"}
+  "builtWith": {
+    "toolchain": "0.8.11",
+    "types": "0.8.11"
+  }
 }
